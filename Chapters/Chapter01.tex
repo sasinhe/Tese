@@ -1,0 +1,72 @@
+%************************************************
+\chapter{C*-Algebras}\label{ch:C*-Algebras}
+%************************************************
+
+C*-algebra theory is an abstraction of the theory of bounded linear operators on a Hilbert space $B(\mathcal{H})$. The idea is to generalize the behavior of these operators by defining an algebraic structure that captures their essential properties. In this chapter, we give an overview of this structure.
+
+Let $\mathfrak{A}$ be a vector space over the complex numbers $\mathbb{C}$. We define an \textbf{algebra} by equipping the vector space $\mathfrak{A}$ with a multiplication law that associates an element $AB \in \mathfrak{A}$ to every pair of elements $A,B \in \mathfrak{A}$, obeying the following properties:
+
+\begin{enumerate}
+    \item $A(BC) = (AB)C$ 
+    \item $A(B+C) = AB + AC$  
+    \item $\alpha \beta (AB) = (\alpha A)(\beta B)$
+\end{enumerate}
+
+for all elements $A,B,C \in \mathfrak{A}$ and $\alpha ,\beta \in \mathbb{C}$.
+
+A subspace $\mathfrak{B} \subset \mathfrak{A}$ that is closed under the operations defined for the algebra is called a \textbf{subalgebra}. If the algebra is commutative, i.e., $ AB = BA \quad \forall A,B \in \mathfrak{A}$, we call it an \textbf{abelian algebra}.
+
+Another important aspect of bounded linear operators on a Hilbert space is the adjoint map $A \mapsto A^\dagger$, which maps operators acting on the space to operators acting on the dual space\footnote{It is a well-known fact that the dual of a Hilbert space is isomorphic to the space itself. What we mean here is that the adjoint map preserves the inner product structure, i.e., $(\psi , A \phi ) = (A^\dagger \psi , \phi ) \quad \forall \psi ,\phi  \in \mathcal{H}$.}. We would like to reproduce this mapping without any mention to an inner product space, thus we define a general adjoint (or involution) map $A \mapsto A^*$, with the following properties:
+
+\begin{enumerate}
+    \item $A^{**} = A$
+    \item $(AB)^* = B^* A^*$
+    \item $(\alpha A + \beta B)^* = \bar{\alpha}A^{*} + \bar{\beta }B^*$ 
+\end{enumerate}
+
+For all elements $A,B \in \mathfrak{A}$ and $\alpha ,\beta \in \mathbb{C}$, where $\bar{\alpha}$ is the complex-conjugate of the complex number $\alpha$. An algebra with an involution is called a \textbf{*-algebra}. 
+
+The algebra $\mathfrak{A}$ is a \textbf{normed algebra} if for every operator $A \in \mathfrak{A}$ there is a associated real positive number $\left\| A \right\| $, the norm of $A$, satisfying
+
+\begin{enumerate}
+    \item $\left\| A \right\| = 0 \iff A = 0$
+    \item $\left\| \alpha A \right\| = |\alpha | \left\| A \right\|  $
+    \item $\left\| A + B \right\| \leq \left\| A \right\| + \left\| B \right\|   $
+    \item $\left\| AB \right\| \leq \left\| A \right\| \left\| B \right\|  $ 
+\end{enumerate}
+
+The last two conditions are called the \textbf{triangle inequality} and \textbf{product inequality} respectively. 
+
+From a norm we can define a metric topology on $\mathfrak{A}$, called the \textbf{Uniform Topology}\footnote{The term ``uniform'' refers to the fact that a sequence of operators $(A_n)$ converges to a given operator $A$ if and only if the convergence is uniform over all vectors in the Hilbert space, i.e., $\|A_n - A\| \to 0$, which implies $\|(A_n - A)\psi\| \to 0$ uniformly for all unit vectors $\psi \in \mathcal{H}$. }, defined by the open balls 
+\begin{align}
+B(A, r) = \left\{  B \in \mathfrak{A}: \left\| A-B \right\| < r \right\} 
+\end{align}
+
+If $\mathfrak{A}$ is complete with respect to the uniform topology we it a \textbf{Banach algebra}. Analogously if $\mathfrak{A}$ is an algebra with an involution and it is also complete with respect to the uniform topology it is called a \textbf{Banach-* algebra}. 
+
+For bounded operators on a Hilbert space, the adjoint map and the norm are closely related through the inner product. Indeed, for a given Hilbert space, the adjoint of an operator $A$ is the unique operator satisfying
+\begin{align}
+    (A \psi , \phi ) = (\psi , A^\dagger \phi ) \quad \forall \psi , \phi \in \mathcal{H}.
+\end{align}
+Analogously, we define the norm of the operator as its ``maximum action'' on elements of the Hilbert space by the formula
+\begin{align}
+    \left\| A \right\| = \sup_{\left\| \psi \right\| = 1 } \|A \psi\|.
+\end{align}
+We can make this relation more explicit. Let $A \in B(\mathcal{H})$ be an operator acting on the Hilbert space $\mathcal{H}$. Then
+\begin{align}
+\left\| A \right\|^2 
+&= \sup_{\left\| \psi  \right\| = 1 } \|A \psi\|^2 \\
+&= \sup_{\left\| \psi  \right\| = 1 } (A \psi , A \psi ) \\
+&= \sup_{\left\| \psi  \right\| = 1 } (A^{\dagger} A \psi , \psi )\\
+&= \left\| A^{\dagger} A \right\|.
+\end{align}
+
+What this property represents is a coupling between the norm and the adjoint operation through the inner product of $\mathcal{H}$. For our generalization we want to maintain this consistency without mentioning any inner product space, so we define our object of interest, the \textbf{C*-algebra} by the property
+
+\begin{definition}[$C^*$-algebra]
+A $C^*$-algebra is a Banach $*$-algebra $\mathfrak{A}$ such that for every element $A \in \mathfrak{A}$ the following relation holds:
+\begin{align}
+    \| A \|^2 = \| A^* A \|.
+\end{align}
+\end{definition}
+
