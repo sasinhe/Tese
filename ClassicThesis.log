@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.3.9)  6 APR 2026 18:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.3.9)  17 APR 2026 15:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1232,10 +1232,7 @@ File: bkm-pdftex.def 2023-12-10 v1.31 bookmark driver for pdfTeX and luaTeX (HO)
 LaTeX Font Info:    Trying to load font information for T1+pplj on input line 55.
  (/usr/share/texmf-dist/tex/latex/psnfss/t1pplj.fd
 File: t1pplj.fd 2004/09/06 font definitions for T1/pplj.
-) (./ClassicThesis.aux (./FrontBackmatter/DirtyTitlepage.aux) (./FrontBackmatter/Titlepage.aux) (./FrontBackmatter/Titleback.aux) (./FrontBackmatter/Dedication.aux) (./FrontBackmatter/Abstract.aux
-Package babel Info: 'ngerman' activates 'german' shorthands.
-(babel)             Reported on input line 3.
-) (./FrontBackmatter/Publications.aux) (./FrontBackmatter/Acknowledgments.aux) (./FrontBackmatter/Contents.aux) (./Chapters/Chapter01.aux) (./Chapters/Chapter02.aux) (./Chapters/Chapter03.aux) (./Chapters/Chapter0A.aux) (./FrontBackmatter/Bibliography.aux) (./FrontBackmatter/Declaration.aux) (./FrontBackmatter/Colophon.aux))
+) (./ClassicThesis.aux (./FrontBackmatter/DirtyTitlepage.aux) (./Chapters/Chapter01.aux))
 \openout1 = `ClassicThesis.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 55.
@@ -1306,8 +1303,6 @@ Package biblatex Info: Data encoding 'ascii' specified.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'ClassicThesis.bbl' found.
  (./ClassicThesis.bbl)
-Package biblatex Info: ... file 'ClassicThesis1-blx.bbl' found.
- (./ClassicThesis1-blx.bbl)
 Package biblatex Info: Reference section=0 on input line 55.
 Package biblatex Info: Reference segment=0 on input line 55.
 
@@ -1436,60 +1431,31 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )) [1
 
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc}]
-\openout2 = `FrontBackmatter/Titlepage.aux'.
-
- (./FrontBackmatter/Titlepage.tex
-<gfx/TFZsuperellipse_bw.pdf, id=12, 260.5755pt x 203.14595pt>
-File: gfx/TFZsuperellipse_bw.pdf Graphic file (type pdf)
-<use gfx/TFZsuperellipse_bw.pdf>
-Package pdftex.def Info: gfx/TFZsuperellipse_bw.pdf  used on input line 22.
-(pdftex.def)             Requested size: 170.71652pt x 133.09721pt.
- [2
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc}] [2
 
 
 
 
 
- <./gfx/TFZsuperellipse_bw.pdf>])
-\openout2 = `FrontBackmatter/Titleback.aux'.
 
- (./FrontBackmatter/Titleback.tex
-LaTeX Font Info:    Trying to load font information for TS1+pplj on input line 8.
- (/usr/share/texmf-dist/tex/latex/psnfss/ts1pplj.fd
+]
+\openout2 = `Chapters/Chapter01.aux'.
+
+ (./Chapters/Chapter01.tex
+chapter 1.
+LaTeX Font Info:    Trying to load font information for TS1+pplj on input line 7.
+(/usr/share/texmf-dist/tex/latex/psnfss/ts1pplj.fd
 File: ts1pplj.fd 2004/09/06 font definitions for TS1/pplj.
-))
-Underfull \hbox (badness 10000) in paragraph at lines 12--68
-
- []
-
-[3
-
-
-
-]
-\openout2 = `FrontBackmatter/Dedication.aux'.
-
- (./FrontBackmatter/Dedication.tex) [4
-
-
-
-
-
-]
-\openout2 = `FrontBackmatter/Abstract.aux'.
-
- (./FrontBackmatter/Abstract.tex
-LaTeX Font Info:    Trying to load font information for T1+fvm on input line 15.
- (/usr/share/texmf-dist/tex/latex/bera/t1fvm.fd
-File: t1fvm.fd 2004/09/07 scalable font definitions for T1/fvm.
 )
-LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
-(Font)              scaled to size 9.30756pt on input line 15.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `fvm' (encoding: T1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
+Package microtype Info: Character `029' is missing
+(microtype)             in font `T1/pplj/m/sc/10.95'.
+(microtype)             Ignoring protrusion settings for this character.
+ (/usr/share/texmf-dist/tex/latex/microtype/mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+fplmbb on input line 28.
+ (/usr/share/texmf-dist/tex/latex/psnfss/ufplmbb.fd
+File: ufplmbb.fd 2003/10/30 Fontinst v1.914 font definitions for U/fplmbb.
 )
 
 Package scrlayer-scrpage Warning: \headheight to low.
@@ -1499,7 +1465,7 @@ Package scrlayer-scrpage Warning: \headheight to low.
 (scrlayer-scrpage)                processing, but you should do this yourself,
 (scrlayer-scrpage)                e.g., setting geometry's option
 (scrlayer-scrpage)                `head=18.0pt'.
-(scrlayer-scrpage)                I'll also decrease \topmargin on input line 71.
+(scrlayer-scrpage)                I'll also decrease \topmargin on input line 38.
 
 
 Overfull \vbox (2.05pt too high) has occurred while \output is active []
@@ -1514,269 +1480,13 @@ Package scrlayer-scrpage Warning: \footheight to low.
 (scrlayer-scrpage)                e.g., using
 (scrlayer-scrpage)                  \setlength{\footheight}{18.0pt}
 (scrlayer-scrpage)                in your preamble.
-(scrlayer-scrpage)                I'll also increase \footskip on input line 71.
+(scrlayer-scrpage)                I'll also increase \footskip on input line 38.
 
-[5
+[3
 
 
 
-
-
-]
-\openout2 = `FrontBackmatter/Publications.aux'.
-
- (./FrontBackmatter/Publications.tex
-\blx@maxsegment@1=\count488
-\blx@sectionciteorder@1=\count489
-Package biblatex Info: Reference section=1 on input line 10.
-\openout3 = `ClassicThesis1-blx.aux'.
-
-Package biblatex Info: Setting label 'refsection:1' on input line 10.
-Package microtype Info: Character `029' is missing
-(microtype)             in font `T1/pplj/m/sc/10.95'.
-(microtype)             Ignoring protrusion settings for this character.
-
-Overfull \hbox (0.3768pt too wide) in paragraph at lines 13--13
-\T1/pplj/m/it/10.95 Cloud Com-put-ing (ES-OCC 2013)\T1/pplj/m/n/10.95 . Springer, 2013, pp. 172^^U179. \T1/pplj/m/sc/10.95 isbn\T1/pplj/m/n/10.95 :
- []
-
-
-Overfull \hbox (1.16197pt too wide) in paragraph at lines 13--13
-[]\T1/pplj/m/n/10.95 André Miede. ^^P  The-ses and other Beau-ti-ful Doc-u-ments with \T1/fvm/m/n/10.95 clas-
- []
-
-[6
-
-
-
-
-
-
-
-]
-Package biblatex Info: Reference section=0 on input line 14.
-)
-Overfull \hbox (6.14833pt too wide) in paragraph at lines 16--72
-[]\T1/pplj/m/it/10.95 Attention\T1/pplj/m/n/10.95 : This re-quires a sep-a-rate run of \T1/fvm/m/n/10.95 bibtex \T1/pplj/m/n/10.95 for your \T1/fvm/m/n/10.95 refsection\T1/pplj/m/n/10.95 ,
- []
-
-[7]
-\openout2 = `FrontBackmatter/Acknowledgments.aux'.
-
- (./FrontBackmatter/Acknowledgments.tex
-LaTeX Font Info:    Font shape `T1/pplj/m/sl' in size <10.95> not available
-(Font)              Font shape `T1/pplj/m/it' tried instead on input line 7.
-
-Overfull \hbox (2.90268pt too wide) in paragraph at lines 27--37
-[]\T1/pplj/m/n/10.95 Regarding the ty-pog-ra-phy and other help, many thanks go to Marco
- []
-
-) [8
-
-
-
-
-
-]
-\openout2 = `FrontBackmatter/Contents.aux'.
-
- (./FrontBackmatter/Contents.tex
-Package tocbasic Info: character protrusion at toc deactivated on input line 11.
- (./ClassicThesis.toc
-Overfull \hbox (4.80266pt too wide) in paragraph at lines 6--6
- [][] [][]\T1/pplj/m/sc/10.95/80ls an in-tro-duc-tion to von neum-man al-ge-bras[] []  
- []
-
-)
-\tf@toc=\write4
-\openout4 = `ClassicThesis.toc'.
-
- [9
-
-
-
-
-
-
-
-]
-Package tocbasic Info: character protrusion at lof deactivated on input line 31.
- (./ClassicThesis.lof)
-\tf@lof=\write5
-\openout5 = `ClassicThesis.lof'.
-
-Package tocbasic Info: character protrusion at lot deactivated on input line 42.
- (./ClassicThesis.lot)
-\tf@lot=\write6
-\openout6 = `ClassicThesis.lot'.
-
-Package tocbasic Info: character protrusion at lol deactivated on input line 54.
- (./ClassicThesis.lol
-Package tocbasic Info: Using my definition of `\numberline' on input line 11.
-)
-\tf@lol=\write7
-\openout7 = `ClassicThesis.lol'.
-
-) [10
-
-] [1
-
-
-
-
-
-
-
-
-]
-\openout2 = `Chapters/Chapter01.aux'.
-
- (./Chapters/Chapter01.tex
-chapter 1.
-(/usr/share/texmf-dist/tex/latex/microtype/mt-euf.cfg
-File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
-)
-LaTeX Font Info:    Trying to load font information for U+fplmbb on input line 7.
- (/usr/share/texmf-dist/tex/latex/psnfss/ufplmbb.fd
-File: ufplmbb.fd 2003/10/30 Fontinst v1.914 font definitions for U/fplmbb.
-) [2
-
-
-
-] [3]) [4] [5
-
-
-
-
-
-
-]
-\openout2 = `Chapters/Chapter02.aux'.
-
- (./Chapters/Chapter02.tex
-chapter 2.
-Package acronym Info: Label `acro:UML' newly defined as it shall be overridden
-although it is yet undefined on input line 23.
-
-Overfull \hbox (1.02399pt too wide) in paragraph at lines 29--34
-\T1/pplj/m/n/10.95 clu-daturque. Al-bu-cius ap-pel-lan-tur de-ter-ruis-set id eam, viven-dum par-
- []
-
-[6
-
-
-
-]
-Package acronym Info: Label `acro:API' newly defined as it shall be overridden
-although it is yet undefined on input line 50.
- [7] [8]
-<gfx/example_1.jpg, id=236, 240.9pt x 180.675pt>
-File: gfx/example_1.jpg Graphic file (type jpg)
-<use gfx/example_1.jpg>
-Package pdftex.def Info: gfx/example_1.jpg  used on input line 167.
-(pdftex.def)             Requested size: 151.19897pt x 113.40128pt.
-<gfx/example_2.jpg, id=237, 240.9pt x 180.675pt>
-File: gfx/example_2.jpg Graphic file (type jpg)
-<use gfx/example_2.jpg>
-Package pdftex.def Info: gfx/example_2.jpg  used on input line 170.
-(pdftex.def)             Requested size: 151.19897pt x 113.40128pt.
-<gfx/example_3.jpg, id=238, 240.9pt x 180.675pt>
-File: gfx/example_3.jpg Graphic file (type jpg)
-<use gfx/example_3.jpg>
-Package pdftex.def Info: gfx/example_3.jpg  used on input line 172.
-(pdftex.def)             Requested size: 151.19897pt x 113.40128pt.
-<gfx/example_4.jpg, id=239, 240.9pt x 180.675pt>
-File: gfx/example_4.jpg Graphic file (type jpg)
-<use gfx/example_4.jpg>
-Package pdftex.def Info: gfx/example_4.jpg  used on input line 174.
-(pdftex.def)             Requested size: 151.19897pt x 113.40128pt.
-Package acronym Info: Label `acro:DRY' newly defined as it shall be overridden
-although it is yet undefined on input line 176.
-) [9] [10 <./gfx/example_1.jpg> <./gfx/example_2.jpg> <./gfx/example_3.jpg> <./gfx/example_4.jpg>]
-\openout2 = `Chapters/Chapter03.aux'.
-
- (./Chapters/Chapter03.tex
-chapter 3.
-
-Overfull \hbox (1.89992pt too wide) in paragraph at lines 4--7
-\T1/pplj/m/n/10.95 Ei choro aeterno an-tiopam mea, labitur bono-rum pri no. His no decore
- []
-
-LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
-(Font)              scaled to size 7.65005pt on input line 13.
-LaTeX Font Info:    Font shape `T1/fvm/m/it' in size <9> not available
-(Font)              Font shape `T1/fvm/m/sl' tried instead on input line 24.
-LaTeX Font Info:    Font shape `T1/fvm/m/sl' will be
-(Font)              scaled to size 7.65005pt on input line 24.
-[11
-
-
-
-
-
-] [12]) [13] [14
-
-
-
-
-
-
-]
-\openout2 = `Chapters/Chapter0A.aux'.
-
- (./Chapters/Chapter0A.tex
-chapter A.
-
-Overfull \hbox (1.02399pt too wide) in paragraph at lines 7--13
-\T1/pplj/m/n/10.95 clu-daturque. Al-bu-cius ap-pel-lan-tur de-ter-ruis-set id eam, viven-dum par-
- []
-
-(/usr/share/texmf-dist/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)
-LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
-(Font)              scaled to size 8.50006pt on input line 62.
-) [15
-
-
-
-] [16]
-\openout2 = `FrontBackmatter/Bibliography.aux'.
-
- (./FrontBackmatter/Bibliography.tex)
-Overfull \hbox (3.0117pt too wide) in paragraph at lines 108--108
-[]\T1/pplj/m/n/10.95 Jon Bent-ley. \T1/pplj/m/it/10.95 Pro-gram-ming Pearls\T1/pplj/m/n/10.95 . 2nd. Boston, MA, USA: Addison--
- []
-
-[17
-
-
-
-
-
-
-
-]
-\openout2 = `FrontBackmatter/Declaration.aux'.
-
- (./FrontBackmatter/Declaration.tex) [18
-
-
-
-
-
-
-
-]
-\openout2 = `FrontBackmatter/Colophon.aux'.
-
- (./FrontBackmatter/Colophon.tex) [19
-
-
-
-
-
-] (./ClassicThesis.aux (./FrontBackmatter/DirtyTitlepage.aux) (./FrontBackmatter/Titlepage.aux) (./FrontBackmatter/Titleback.aux) (./FrontBackmatter/Dedication.aux) (./FrontBackmatter/Abstract.aux) (./FrontBackmatter/Publications.aux) (./FrontBackmatter/Acknowledgments.aux) (./FrontBackmatter/Contents.aux) (./Chapters/Chapter01.aux) (./Chapters/Chapter02.aux) (./Chapters/Chapter03.aux) (./Chapters/Chapter0A.aux) (./FrontBackmatter/Bibliography.aux) (./FrontBackmatter/Declaration.aux) (./FrontBackmatter/Colophon.aux))
+] [4] [5] [6] [7] [8] [9]) [10] (./ClassicThesis.aux (./FrontBackmatter/DirtyTitlepage.aux) (./Chapters/Chapter01.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -1922,7 +1632,6 @@ american.lbx    2025/07/10 v3.21 biblatex localization (PK/MW)
   german.lbx    2025/07/10 v3.21 biblatex localization (PK/MW)
  ngerman.lbx    2025/07/10 v3.21 biblatex localization (PK/MW)
 ClassicThesis.bbl
-ClassicThesis1-blx.bbl
 supp-pdf.mkii
 epstopdf-base.sty    2020-01-24 v2.11 Base part for package epstopdf
 epstopdf-sys.cfg    2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
@@ -1936,30 +1645,10 @@ FrontBackmatter/DirtyTitlepage.tex
  ot1zplm.fd    2002/09/08 Fontinst v1.914 font definitions for OT1/zplm.
   mt-msa.cfg    2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
   mt-msb.cfg    2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
-FrontBackmatter/Titlepage.tex
-gfx/TFZsuperellipse_bw.pdf
-FrontBackmatter/Titleback.tex
- ts1pplj.fd    2004/09/06 font definitions for TS1/pplj.
-FrontBackmatter/Dedication.tex
-FrontBackmatter/Abstract.tex
-   t1fvm.fd    2004/09/07 scalable font definitions for T1/fvm.
-FrontBackmatter/Publications.tex
-FrontBackmatter/Acknowledgments.tex
-FrontBackmatter/Contents.tex
 Chapters/Chapter01.tex
+ ts1pplj.fd    2004/09/06 font definitions for TS1/pplj.
   mt-euf.cfg    2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
  ufplmbb.fd    2003/10/30 Fontinst v1.914 font definitions for U/fplmbb.
-Chapters/Chapter02.tex
-gfx/example_1.jpg
-gfx/example_2.jpg
-gfx/example_3.jpg
-gfx/example_4.jpg
-Chapters/Chapter03.tex
-Chapters/Chapter0A.tex
-lstlang1.sty    2025/11/14 1.11b listings language file
-FrontBackmatter/Bibliography.tex
-FrontBackmatter/Declaration.tex
-FrontBackmatter/Colophon.tex
  ***********
 
 Package logreq Info: Writing requests to 'ClassicThesis.run.xml'.
@@ -1967,18 +1656,18 @@ Package logreq Info: Writing requests to 'ClassicThesis.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 34276 strings out of 467525
- 649169 string characters out of 5425862
- 1678377 words of memory out of 5000000
- 62364 multiletter control sequences out of 15000+600000
- 737125 words of font info for 239 fonts, out of 8000000 for 9000
+ 32745 strings out of 467525
+ 616347 string characters out of 5425862
+ 1492224 words of memory out of 5000000
+ 61080 multiletter control sequences out of 15000+600000
+ 704139 words of font info for 179 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
- 108i,23n,130p,11245b,2398s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurb10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eusm10.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplbj8a.pfb></usr/share/texmf-dist/fonts/type1/public/mathpazo/fplmbb.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplrc8a.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplrij8a.pfb></usr/share/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb></usr/share/texmf-dist/fonts/type1/public/bera/fvmro8a.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on ClassicThesis.pdf (29 pages, 317935 bytes).
+ 108i,23n,125p,11245b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurb10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eusm10.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplbj8a.pfb></usr/share/texmf-dist/fonts/type1/public/mathpazo/fplmbb.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplrc8a.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
+Output written on ClassicThesis.pdf (10 pages, 170937 bytes).
 PDF statistics:
- 515 PDF objects out of 1000 (max. 8388607)
- 434 compressed objects within 5 object streams
- 135 named destinations out of 1000 (max. 500000)
- 32522 words of extra memory for PDF output out of 35830 (max. 10000000)
+ 204 PDF objects out of 1000 (max. 8388607)
+ 158 compressed objects within 2 object streams
+ 50 named destinations out of 1000 (max. 500000)
+ 14385 words of extra memory for PDF output out of 14400 (max. 10000000)
 

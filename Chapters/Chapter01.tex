@@ -2,7 +2,28 @@
 \chapter{C*-Algebras}\label{ch:C*-Algebras}
 %************************************************
 
-C*-algebra theory is an abstraction of the theory of bounded linear operators on a Hilbert space $B(\mathcal{H})$. The idea is to generalize the behavior of these operators by defining an algebraic structure that captures their essential properties. In this chapter, we give an overview of this structure.
+Topics to cover:
+\begin{itemize}
+    \item Spectrum and resolvent
+    \item Special classes of elements (self-adjoint, unitary, normal)
+    \item Functional calculus
+    \item States and GNS construction
+    \item *-homomorphisms and representations
+    \item Commutative C*-algebras (Gelfand theory)
+    \item Examples and physical interpretation
+\end{itemize}
+
+
+
+
+
+
+
+
+
+C*-algebra theory arises as an abstraction of the algebra of bounded linear operators on a Hilbert space $B(\mathcal{H})$. The goal is to isolate the essential algebraic and analytic properties of these operators and encode them in an abstract structure. In this chapter, we introduce the basic definitions and properties of C*-algebras.
+
+\section{Algebras}
 
 Let $\mathfrak{A}$ be a vector space over the complex numbers $\mathbb{C}$. We define an \textbf{algebra} by equipping the vector space $\mathfrak{A}$ with a multiplication law that associates an element $AB \in \mathfrak{A}$ to every pair of elements $A,B \in \mathfrak{A}$, obeying the following properties:
 
@@ -14,36 +35,62 @@ Let $\mathfrak{A}$ be a vector space over the complex numbers $\mathbb{C}$. We d
 
 for all elements $A,B,C \in \mathfrak{A}$ and $\alpha ,\beta \in \mathbb{C}$.
 
+An element $\mathbb{1} \in \mathfrak{A}$ is called an \textbf{identity} (or unit) if
+\[
+\mathbb{1}A = A\mathbb{1} = A \quad \forall A \in \mathfrak{A}.
+\]
+If such an element exists, the algebra is called \textbf{unital}.
+
+An element $A \in \mathfrak{A}$ is \textbf{invertible} if there exists $B \in \mathfrak{A}$ such that
+\[
+AB = BA = \mathbb{1}.
+\]
+
+Not all elements in $\mathfrak{A}$ are necessarily invertible, but if $A$ is invertible then its inverse is unique and we denote it by $A^{-1}$.
+
 A subspace $\mathfrak{B} \subset \mathfrak{A}$ that is closed under the operations defined for the algebra is called a \textbf{subalgebra}. If the algebra is commutative, i.e., $ AB = BA \quad \forall A,B \in \mathfrak{A}$, we call it an \textbf{abelian algebra}.
 
-Another important aspect of bounded linear operators on a Hilbert space is the adjoint map $A \mapsto A^\dagger$, which maps operators acting on the space to operators acting on the dual space\footnote{It is a well-known fact that the dual of a Hilbert space is isomorphic to the space itself. What we mean here is that the adjoint map preserves the inner product structure, i.e., $(\psi , A \phi ) = (A^\dagger \psi , \phi ) \quad \forall \psi ,\phi  \in \mathcal{H}$.}. We would like to reproduce this mapping without any mention to an inner product space, thus we define a general adjoint (or involution) map $A \mapsto A^*$, with the following properties:
+Another important aspect of bounded linear operators on a Hilbert space is the adjoint map $A \mapsto A^\dagger$, which maps operators acting on the space to operators acting on the dual space\footnote{It is a well-known fact that the dual of a Hilbert space is isomorphic to the space itself. What we mean here is that the adjoint map preserves the inner product structure, i.e., $(\psi , A \phi ) = (A^\dagger \psi , \phi ) \quad \forall \psi ,\phi  \in \mathcal{H}$.}. We would like to reproduce this mapping without any mention to an inner product space, thus we define a general adjoint (or involution) map $A \mapsto A^*$, as a map from $\mathfrak{A}$ to itself satisfying the following properties:
 
+\begin{definition}
+An \textbf{involution} on $\mathfrak{A}$ is a map $A \mapsto A^*$ satisfying:
 \begin{enumerate}
     \item $A^{**} = A$
     \item $(AB)^* = B^* A^*$
-    \item $(\alpha A + \beta B)^* = \bar{\alpha}A^{*} + \bar{\beta }B^*$ 
+    \item $(\alpha A + \beta B)^* = \overline{\alpha}A^* + \overline{\beta}B^*$
 \end{enumerate}
+for all $A,B \in \mathfrak{A}$ and $\alpha,\beta \in \mathbb{C}$.
+\end{definition}
 
-For all elements $A,B \in \mathfrak{A}$ and $\alpha ,\beta \in \mathbb{C}$, where $\bar{\alpha}$ is the complex-conjugate of the complex number $\alpha$. An algebra with an involution is called a \textbf{*-algebra}. 
+An algebra equipped with an involution is called a \textbf{*-algebra}.
 
-The algebra $\mathfrak{A}$ is a \textbf{normed algebra} if for every operator $A \in \mathfrak{A}$ there is a associated real positive number $\left\| A \right\| $, the norm of $A$, satisfying
 
+A \textbf{normed algebra} is an algebra $\mathfrak{A}$ endowed with a norm $\|\cdot\|$ such that for all $A,B \in \mathfrak{A}$ and $\alpha \in \mathbb{C}$:
 \begin{enumerate}
-    \item $\left\| A \right\| = 0 \iff A = 0$
-    \item $\left\| \alpha A \right\| = |\alpha | \left\| A \right\|  $
-    \item $\left\| A + B \right\| \leq \left\| A \right\| + \left\| B \right\|   $
-    \item $\left\| AB \right\| \leq \left\| A \right\| \left\| B \right\|  $ 
+    \item $\|A\| = 0 \iff A = 0$
+    \item $\|\alpha A\| = |\alpha| \|A\|$
+    \item $\|A + B\| \leq \|A\| + \|B\|$
+    \item $\|AB\| \leq \|A\| \|B\|$
 \end{enumerate}
+
 
 The last two conditions are called the \textbf{triangle inequality} and \textbf{product inequality} respectively. 
 
-From a norm we can define a metric topology on $\mathfrak{A}$, called the \textbf{Uniform Topology}\footnote{The term ``uniform'' refers to the fact that a sequence of operators $(A_n)$ converges to a given operator $A$ if and only if the convergence is uniform over all vectors in the Hilbert space, i.e., $\|A_n - A\| \to 0$, which implies $\|(A_n - A)\psi\| \to 0$ uniformly for all unit vectors $\psi \in \mathcal{H}$. }, defined by the open balls 
+From a norm we can define a metric topology on $\mathfrak{A}$, called the \textbf{uniform topology}\footnote{The term ``uniform'' refers to the fact that a sequence of operators $(A_n)$ converges to a given operator $A$ if and only if the convergence is uniform over all vectors in the Hilbert space, i.e., $\|A_n - A\| \to 0$, which implies $\|(A_n - A)\psi\| \to 0$ uniformly for all unit vectors $\psi \in \mathcal{H}$. }, defined by the open balls 
 \begin{align}
 B(A, r) = \left\{  B \in \mathfrak{A}: \left\| A-B \right\| < r \right\} 
 \end{align}
 
-If $\mathfrak{A}$ is complete with respect to the uniform topology we it a \textbf{Banach algebra}. Analogously if $\mathfrak{A}$ is an algebra with an involution and it is also complete with respect to the uniform topology it is called a \textbf{Banach-* algebra}. 
+If $\mathfrak{A}$ is complete with respect to the uniform topology, i.e.every Cauchy sequence converges in $\mathfrak{A}$,  we it a \textbf{Banach algebra}. Analogously if $\mathfrak{A}$ is an algebra with an involution and it is also complete with respect to the uniform topology it is called a \textbf{Banach-* algebra}. 
+\medskip
 
+\textbf{Examples:}
+\begin{itemize}
+    \item The algebra $B(\mathcal{H})$ of bounded operators on a Hilbert space, with the operator norm and adjoint.
+    \item The matrix algebra $M_n(\mathbb{C})$ with the usual matrix operations and adjoint given by conjugate transpose.
+\end{itemize}
+
+\section{The C*-property}
 For bounded operators on a Hilbert space, the adjoint map and the norm are closely related through the inner product. Indeed, for a given Hilbert space, the adjoint of an operator $A$ is the unique operator satisfying
 \begin{align}
     (A \psi , \phi ) = (\psi , A^\dagger \phi ) \quad \forall \psi , \phi \in \mathcal{H}.
@@ -61,7 +108,7 @@ We can make this relation more explicit. Let $A \in B(\mathcal{H})$ be an operat
 &= \left\| A^{\dagger} A \right\|.
 \end{align}
 
-What this property represents is a coupling between the norm and the adjoint operation through the inner product of $\mathcal{H}$. For our generalization we want to maintain this consistency without mentioning any inner product space, so we define our object of interest, the \textbf{C*-algebra} by the property
+What this property represents is a coupling between the norm and the adjoint operation through the inner product of $\mathcal{H}$. For our generalization we want to maintain this consistency without mentioning any inner product space, so we define our object of interest, the \textbf{C*-algebra} by taking this property as an axiom.
 
 \begin{definition}[$C^*$-algebra]
 A $C^*$-algebra is a Banach $*$-algebra $\mathfrak{A}$ such that for every element $A \in \mathfrak{A}$ the following relation holds:
@@ -69,4 +116,94 @@ A $C^*$-algebra is a Banach $*$-algebra $\mathfrak{A}$ such that for every eleme
     \| A \|^2 = \| A^* A \|.
 \end{align}
 \end{definition}
+
+
+This property combined with the product inequality implies that $\| A^* \| = \| A \|$ for every $A \in \mathfrak{A}$, because 
+\begin{align}
+\left\| A \right\|^2 &= \left\| A^* A \right\| \leq \left\| A^* \right\| \left\| A \right\| 
+\end{align}
+inverting the role of $A$ and $A^*$ we conclude that $\| A^* \| = \| A \|$.
+
+Not all C*-algebras have an identity element $\mathbb{1}$ but we can always construct one, as the following theorem shows. 
+
+\begin{theorem}[Unitization]
+Let $\mathfrak{A}$ be a C*-algebra without identity. Define
+\[
+\tilde{\mathfrak{A}} = \mathbb{C} \oplus \mathfrak{A}
+\]
+with operations
+\begin{align*}
+(\alpha, A) + (\beta, B) &= (\alpha + \beta, A + B), \\
+(\alpha, A)(\beta, B) &= (\alpha\beta, \alpha B + \beta A + AB), \\
+(\alpha, A)^* &= (\overline{\alpha}, A^*).
+\end{align*}
+Then $\tilde{\mathfrak{A}}$ is a unital C*-algebra containing $\mathfrak{A}$ as a subalgebra via the embedding $A \mapsto (0,A)$. The element $(1,0)$ is the identity.
+\end{theorem}
+
+
+The proof is left as an exercise to the reader, but it's sinple to show that this form a valid C*-algebra. The identity in this algebra is identified as the pair $(1,0)$. \\
+Since we can always extend our algebra to include an identity, we will only consider C*-algebras with an identity element.
+
+
+\section{Spectral theory in C*-algebras}
+Spectral theory originates in the study of quadratic forms and determinants by Joseph-Louis Lagrange and Augustin-Louis Cauchy, which led to results such as the principal axes theorem in finite-dimensional settings. In this early context, the focus was on diagonalizing matrices and identifying their eigenvalues. The modern formulation, developed by David Hilbert and John von Neumann, extends these ideas to infinite-dimensional Hilbert spaces and replaces the notion of a discrete set of eigenvalues with the more general concept of the spectrum, encompassing both discrete and continuous components.
+
+Spectral theory plays a central role in Quantum Mechanics. Since every observable is represented by a self-adjoint operator on a Hilbert space, the spectral theorem provides the framework to analyze such operators by decomposing them into simpler spectral components. This allows one to study infinite-dimensional operators in terms of their spectral properties, which correspond directly to measurable physical quantities.
+
+In this section, we present the fundamental spectral tools required for the development of this dissertation.
+
+
+\subsection{Resolvents, Spectra, and Spectral Radius}
+
+In complex analysis, one of the most fundamental objects comes from the study of the inverse function $z \in \mathbb{C} \to (\lambda - z)^{-1}$. We often are interested in studying the solutions of equations of the form
+\begin{align}\label{eq_resolvent}
+    T x = y
+\end{align}
+For a given operator T and vectors x and y. In many cases, we want to study more general equations than \ref{eq_resolvent}. For instance the equation
+\begin{align}
+    (T - \lambda \mathbb{1}) x = y
+\end{align}
+for some $\lambda \in \mathbb{C}$. There are various reasons why we might want to study this equation, for instance an inhomogeneous linear ODE can be written in this form for $\lambda = 1$, or if we have a solution of \ref{eq_resolvent} and we want to study the stability of this solution under perturbations of $T$ we can write the perturbed equation in the form above. 
+
+In any case, we are interested in the existence and uniqueness of solutions to the equation above. This naturally leads to the question: for which values of $\lambda \in \mathbb{C}$ does the operator $T_\lambda  = (T  - \lambda \mathbb{1})$ admit an inverse?
+
+If $T_\lambda$ is invertible, then for every $y$ there exists a unique solution given by
+\begin{align}
+    x = (T - \lambda \mathbb{1})^{-1} y.
+\end{align}
+Thus, the problem of solving the equation reduces to understanding the inverse of the operator $(T - \lambda \mathbb{1})$.
+
+This motivates the introduction of the \textbf{resolvent} of $T$, defined as the operator-valued function
+\begin{align}
+    R_\lambda(T) = (T - \lambda \mathbb{1})^{-1},
+\end{align}
+whenever the inverse exists. The set of such $\lambda$ is called the \textbf{resolvent set}, while its complement, consisting of those $\lambda$ for which $T_\lambda$ fails to be invertible, is called the \textbf{spectrum} of $T$.
+
+Many things can happen when $T_\lambda$ fails to be invertible. 
+\begin{enumerate}
+    \item If the kernel of $T_\lambda$ is non-trivial, we cannot define the inverse $R_\lambda(T)$. 
+    \item If the range of $T_\lambda$ is not dense, we cannot extend the inverse $R_\lambda(T)$ to the whole space.
+    \item If the range of $T_\lambda$ is dense but not closed, we can define the inverse $R_\lambda(T)$ on a dense subspace, but it will be unbounded because of the bounded inverse theorem. 
+\end{enumerate}
+
+Therefore, these three conditions are necessary in order for $R_\lambda(T)$ to be a well-defined element of our algebra. We can summarize this discussion in the following definition.
+\begin{definition}
+Let $T$ be a linear operator on a complex normed space $X$. The \textbf{resolvent set} of $T$ is the set of complex numbers $\lambda$ (called \textbf{regular values}) such that
+\begin{enumerate}
+   \item $R_\lambda(T)$ exists,
+   \item $R_\lambda(T)$ is bounded,
+   \item $R_\lambda(T)$ is defined on a set which is dense in $X$.
+\end{enumerate}
+The \textbf{spectrum} of $T$ is the set of complex numbers $\lambda$ (called \textbf{singular values}) such that at least one of the conditions above fails. The spectrum is denoted by $\sigma(T)$, while the resolvent set is denoted by $\rho(T)$.
+\end{definition}
+
+The spectrum of an operator can be further decomposed into three disjoint parts:
+\begin{itemize}
+    \item The \textbf{point spectrum} $\sigma_p(T)$, consisting of eigenvalues of $T$, i.e., those $\lambda$ for which $T - \lambda \mathbb{1}$ has a non-trivial kernel.
+    \item The \textbf{continuous spectrum} $\sigma_c(T)$, consisting of those $\lambda$ for which $T - \lambda \mathbb{1}$ has a dense range but is not invertible.
+    \item The \textbf{residual spectrum} $\sigma_r(T)$, consisting of those $\lambda$ for which $T - \lambda \mathbb{1}$ has a non-dense range.
+\end{itemize}
+
+
+These sets can be empty, but they can also be quite complicated. For instance, in finite dimension the spectrum consists only of eigenvalues, but in infinite dimension the spectrum can be a continuous set. For instance, the position operator $X$ on $L^2(\mathbb{R})$ has spectrum $\sigma(X) = \mathbb{R}$, which is purely continuous.
 
