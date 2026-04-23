@@ -4,18 +4,26 @@
 
 Topics to cover:
 \begin{itemize}
+    \item Algebras
+    \item the C*-property
     \item Spectrum and resolvent
-    \item Special classes of elements (self-adjoint, unitary, normal)
+    \item Spectral theorem for bounded operators
+    \item Spectral mapping
     \item Functional calculus
+    \item Special types of elements: normal, self-adjoint, unitary, projection
+    \item spectral theorem for self-adjoint elements
+    \item Positive elements, positive cone and it's importance in physics
     \item States and GNS construction
-    \item *-homomorphisms and representations
-    \item Commutative C*-algebras (Gelfand theory)
     \item Examples and physical interpretation
 \end{itemize}
 
 
 
-
+TODO:
+\begin{itemize}
+    \item proof spectrum is closed https://math.stackexchange.com/questions/4418596/prove-that-the-resolvent-set-is-open
+    \item proof spectral radius
+\end{itemize}
 
 
 
@@ -197,6 +205,8 @@ Let $T$ be a linear operator on a complex normed space $X$. The \textbf{resolven
 The \textbf{spectrum} of $T$ is the set of complex numbers $\lambda$ (called \textbf{singular values}) such that at least one of the conditions above fails. The spectrum is denoted by $\sigma(T)$, while the resolvent set is denoted by $\rho(T)$.
 \end{definition}
 
+Note that we defined the spectrum for a given operator $T$, on a given space $X$. This definition depends on the behavior of $T$ on the whole space $X$, and not just on the algebraic properties of $T$. The same definition can be done for general elements of a C*-algebra, but for that we'll need to introduce the notion of a representation of a C*-algebra, which we will do further down the line.
+
 The spectrum of an operator can be further decomposed into three disjoint parts:
 \begin{itemize}
     \item The \textbf{point spectrum} $\sigma_p(T)$, consisting of eigenvalues of $T$, i.e., those $\lambda$ for which $T - \lambda \mathbb{1}$ has a non-trivial kernel.
@@ -204,6 +214,57 @@ The spectrum of an operator can be further decomposed into three disjoint parts:
     \item The \textbf{residual spectrum} $\sigma_r(T)$, consisting of those $\lambda$ for which $T - \lambda \mathbb{1}$ has a non-dense range.
 \end{itemize}
 
-
 These sets can be empty, but they can also be quite complicated. For instance, in finite dimension the spectrum consists only of eigenvalues, but in infinite dimension the spectrum can be a continuous set. For instance, the position operator $X$ on $L^2(\mathbb{R})$ has spectrum $\sigma(X) = \mathbb{R}$, which is purely continuous.
+
+There are various techniques for studying the spectrum and the resolvent, and one of the simplest is by series expansion. If, for example, $\lambda \in \mathbb{C}$ and $\| T \| < |\lambda|$, then the series $ (R_N)_{N \in \mathbb{N}}$, with $R_N$ given by
+\begin{align}
+    R_N = \lambda^{-1} \sum_{n=0}^N \left( \frac{T}{\lambda} \right)^n
+\end{align}
+Is Cauchy in the norm topology. By completeness of the algebra, it converges to an element $R_\lambda(T)$, which can be shown to be the resolvent of $T$ at $\lambda$. Thus, we have the following result:
+
+\begin{theorem}
+Let $T$ be a linear operator on a complex normed space $X$. If $\| \lambda | > \| T \|$, then $\lambda \in \rho(T)$ and the resolvent is given by the Neumann series
+\begin{align}
+    R_\lambda(T) = \lambda^{-1} \sum_{n=0}^\infty {\left( \frac{T}{\lambda} \right)}^n.
+\end{align}
+\end{theorem}
+\begin{proof}
+    Let $N, M \in \mathbb{N}$ with $M > N$, the difference of the terms fo the sequence $R_M - R_N$ is:
+\begin{align}
+    \left\| R_M - R_N \right\| &= \left| \lambda^{-1} \sum_{n=N+1}^M {\left( \frac{T}{\lambda} \right)}^n \right| \leq |\lambda^{-1}| \sum_{n=N+1}^M {\left| \frac{T}{\lambda}\right|}^n\\
+    &= \frac{1}{|\lambda| - \left\| T \right\| } \left\| \frac{T}{\lambda} \right\|^{N+1} \left(  1- \left\| \frac{T}{\lambda} \right\|^{M-N} \right) \leq \frac{1}{\left| \lambda \right| - \left\| T \right\| } \left\| \frac{T}{\lambda} \right\|^{N+1} \\ 
+\end{align}
+As $N \to \infty$, the right-hand side tends to zero, showing that $(R_N)$ is Cauchy.
+
+To show that the limit $R_\lambda(T)$ is the resolvent, we compute
+\begin{align}
+    (T - \lambda \mathbb{1}) R_\lambda(T) &= \lim_{N \to \infty} (T - \lambda \mathbb{1}) R_N \\
+    &= \lim_{N \to \infty} (T - \lambda \mathbb{1}) \lambda^{-1} \sum_{n=0}^N {\left( \frac{T}{\lambda} \right)}^n \\
+    &= \lim_{N \to \infty} \left(\frac{T}{\lambda} - \mathbb{1}\right)  \sum_{n=0}^N {\left( \frac{T}{\lambda} \right)}^n \\
+    &= \lim_{N \to \infty} \sum_{n=0}^N \left(  \frac{T}{\lambda}\right)^{n+1} -\sum_{n=0}^N  \left(  \frac{T}{\lambda}\right)^{n} \\
+    &= \lim_{N \to \infty} \left[  \left(\mathbb{1} -\frac{T}{\lambda}-\right)  \left(  \mathbb{1} - \left(\frac{T}{\lambda}\right)^N\right)  \cdot \left( \mathbb{1} - \frac{T}{\lambda}  \right)^{-1} \right]\\
+    &= \lim_{N \to \infty} \left(  \mathbb{1} - \left(\frac{T}{\lambda}\right)^N\right) = \mathbb{1}   
+\end{align}
+
+Thus we proved that the Neumann series converges to the resolvent.
+\end{proof}
+One important information that we get from the previous theorem is the fact that the spectrum is a bounded set, with radius defined by
+\begin{align}
+    r(T) := \max \left\{ |\lambda|: \lambda \in \sigma(T) \right\} 
+\end{align}
+
+
+The spectrum and resolvent display some interesting topological properties, as the following theorem shows.
+
+\begin{theorem}
+Let $T$ be a linear operator on a complex normed space $X$. Then the resolvent set $\rho(T)$ is an open subset of $\mathbb{C}$, while the spectrum $\sigma(T)$ is a closed subset of $\mathbb{C}$.
+\end{theorem}
+\begin{proof}
+
+\end{proof}
+
+\subsection{Spectral theorem for bounded linear operators}
+
+
+
 

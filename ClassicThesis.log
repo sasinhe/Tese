@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.3.9)  17 APR 2026 15:40
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.3.9)  23 APR 2026 17:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1447,13 +1447,17 @@ LaTeX Font Info:    Trying to load font information for TS1+pplj on input line 7
 (/usr/share/texmf-dist/tex/latex/psnfss/ts1pplj.fd
 File: ts1pplj.fd 2004/09/06 font definitions for TS1/pplj.
 )
+Overfull \hbox (106.72974pt too wide) in paragraph at lines 24--25
+[]\T1/pplj/m/n/10.95 proof spec-trum is closed https://math.stackexchange.com/questions/4418596/prove-
+ []
+
 Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/pplj/m/sc/10.95'.
 (microtype)             Ignoring protrusion settings for this character.
- (/usr/share/texmf-dist/tex/latex/microtype/mt-euf.cfg
+(/usr/share/texmf-dist/tex/latex/microtype/mt-euf.cfg
 File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+fplmbb on input line 28.
+LaTeX Font Info:    Trying to load font information for U+fplmbb on input line 36.
  (/usr/share/texmf-dist/tex/latex/psnfss/ufplmbb.fd
 File: ufplmbb.fd 2003/10/30 Fontinst v1.914 font definitions for U/fplmbb.
 )
@@ -1465,7 +1469,7 @@ Package scrlayer-scrpage Warning: \headheight to low.
 (scrlayer-scrpage)                processing, but you should do this yourself,
 (scrlayer-scrpage)                e.g., setting geometry's option
 (scrlayer-scrpage)                `head=18.0pt'.
-(scrlayer-scrpage)                I'll also decrease \topmargin on input line 38.
+(scrlayer-scrpage)                I'll also decrease \topmargin on input line 37.
 
 
 Overfull \vbox (2.05pt too high) has occurred while \output is active []
@@ -1480,13 +1484,18 @@ Package scrlayer-scrpage Warning: \footheight to low.
 (scrlayer-scrpage)                e.g., using
 (scrlayer-scrpage)                  \setlength{\footheight}{18.0pt}
 (scrlayer-scrpage)                in your preamble.
-(scrlayer-scrpage)                I'll also increase \footskip on input line 38.
+(scrlayer-scrpage)                I'll also increase \footskip on input line 37.
 
 [3
 
 
 
-] [4] [5] [6] [7] [8] [9]) [10] (./ClassicThesis.aux (./FrontBackmatter/DirtyTitlepage.aux) (./Chapters/Chapter01.aux))
+] [4] [5] [6] [7] [8] [9] [10]
+Overfull \hbox (33.11633pt too wide) detected at line 236
+[]
+ []
+
+[11]) [12] (./ClassicThesis.aux (./FrontBackmatter/DirtyTitlepage.aux) (./Chapters/Chapter01.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -1656,18 +1665,18 @@ Package logreq Info: Writing requests to 'ClassicThesis.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 32745 strings out of 467525
- 616347 string characters out of 5425862
- 1492224 words of memory out of 5000000
- 61080 multiletter control sequences out of 15000+600000
- 704139 words of font info for 179 fonts, out of 8000000 for 9000
+ 32769 strings out of 467525
+ 616656 string characters out of 5425862
+ 1499230 words of memory out of 5000000
+ 61085 multiletter control sequences out of 15000+600000
+ 704541 words of font info for 181 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
- 108i,23n,125p,11245b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurb10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eusm10.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplbj8a.pfb></usr/share/texmf-dist/fonts/type1/public/mathpazo/fplmbb.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplrc8a.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on ClassicThesis.pdf (10 pages, 170937 bytes).
+ 108i,23n,122p,11245b,2371s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/euex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurb10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eurm7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/euler/eusm10.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplbj8a.pfb></usr/share/texmf-dist/fonts/type1/public/mathpazo/fplmbb.pfb></usr/share/texmf-dist/fonts/type1/public/fpl/fplrc8a.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
+Output written on ClassicThesis.pdf (12 pages, 183658 bytes).
 PDF statistics:
- 204 PDF objects out of 1000 (max. 8388607)
- 158 compressed objects within 2 object streams
- 50 named destinations out of 1000 (max. 500000)
- 14385 words of extra memory for PDF output out of 14400 (max. 10000000)
+ 238 PDF objects out of 1000 (max. 8388607)
+ 188 compressed objects within 2 object streams
+ 67 named destinations out of 1000 (max. 500000)
+ 14393 words of extra memory for PDF output out of 14400 (max. 10000000)
 
